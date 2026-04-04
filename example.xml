@@ -1,0 +1,686 @@
+
+<!DOCTYPE article
+  PUBLIC "-//NLM//DTD JATS (Z39.96) Journal Archiving and Interchange DTD with MathML3 v1.4 20241031//EN" "JATS-archivearticle1-4-mathml3.dtd">
+<article xml:lang="en" article-type="research-article" dtd-version="1.4"><?da-xref-anchor-style autodetect?><processing-meta base-tagset="archiving" mathml-version="3.0" table-model="xhtml" tagset-family="jats"><restricted-by>pmc</restricted-by></processing-meta><front><journal-meta><journal-id journal-id-type="nlm-ta">J Dent Res</journal-id><journal-id journal-id-type="iso-abbrev">J Dent Res</journal-id><journal-id journal-id-type="pmc-domain-id">464</journal-id><journal-id journal-id-type="pmc-domain">sageopen</journal-id><journal-id journal-id-type="publisher-id">JDR</journal-id><journal-title-group><journal-title>Journal of Dental Research</journal-title></journal-title-group><issn pub-type="ppub">0022-0345</issn><issn pub-type="epub">1544-0591</issn><custom-meta-group><custom-meta><meta-name>pmc-is-collection-domain</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-collection-title</meta-name><meta-value>Sage Choice</meta-value></custom-meta></custom-meta-group></journal-meta><article-meta><article-id pub-id-type="pmcid">PMC9516597</article-id><article-id pub-id-type="pmcid-ver">PMC9516597.1</article-id><article-id pub-id-type="pmcaid">9516597</article-id><article-id pub-id-type="pmcaiid">9516597</article-id><article-id pub-id-type="pmid">35656591</article-id><article-id pub-id-type="doi">10.1177/00220345221101321</article-id><article-id pub-id-type="publisher-id">10.1177_00220345221101321</article-id><article-version article-version-type="pmc-version">1</article-version><article-categories><subj-group subj-group-type="heading"><subject>Research Reports</subject><subj-group subj-group-type="heading"><subject>Clinical</subject></subj-group></subj-group></article-categories><title-group><article-title>Dental Research Data Availability and Quality According to the FAIR
+Principles</article-title></title-group><contrib-group><contrib contrib-type="author"><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0003-0684-2025</contrib-id><name name-style="western"><surname>Uribe</surname><given-names initials="SE">S.E.</given-names></name><xref rid="aff1-00220345221101321" ref-type="aff">1</xref><xref rid="aff2-00220345221101321" ref-type="aff">2</xref><xref rid="aff3-00220345221101321" ref-type="aff">3</xref><xref rid="aff4-00220345221101321" ref-type="aff">4</xref><xref rid="corresp1-00220345221101321" ref-type="corresp"/></contrib><contrib contrib-type="author"><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0001-6829-0823</contrib-id><name name-style="western"><surname>Sofi-Mahmudi</surname><given-names initials="A">A.</given-names></name><xref rid="aff5-00220345221101321" ref-type="aff">5</xref><xref rid="aff6-00220345221101321" ref-type="aff">6</xref></contrib><contrib contrib-type="author"><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0002-9258-9355</contrib-id><name name-style="western"><surname>Raittio</surname><given-names initials="E">E.</given-names></name><xref rid="aff7-00220345221101321" ref-type="aff">7</xref></contrib><contrib contrib-type="author"><name name-style="western"><surname>Maldupa</surname><given-names initials="I">I.</given-names></name><xref rid="aff2-00220345221101321" ref-type="aff">2</xref></contrib><contrib contrib-type="author"><name name-style="western"><surname>Vilne</surname><given-names initials="B">B.</given-names></name><xref rid="aff1-00220345221101321" ref-type="aff">1</xref></contrib></contrib-group><aff id="aff1-00220345221101321"><label>1</label>Bioinformatics Lab, Riga Stradins
+University, Riga, Latvia</aff><aff id="aff2-00220345221101321"><label>2</label>Department of Conservative Dentistry
+and Oral Health, Riga Stradins University, Riga, Latvia</aff><aff id="aff3-00220345221101321"><label>3</label>School of Dentistry, Universidad
+Austral de Chile, Valdivia, Chile</aff><aff id="aff4-00220345221101321"><label>4</label>Baltic Biomaterials Centre of
+Excellence, Riga Technical University, Riga, Latvia</aff><aff id="aff5-00220345221101321"><label>5</label>Seqiz Health Network, Kurdistan
+University of Medical Sciences, Seqiz, Kurdistan</aff><aff id="aff6-00220345221101321"><label>6</label>Cochrane Iran Associate Centre,
+National Institute for Medical Research Development, Tehran, Iran</aff><aff id="aff7-00220345221101321"><label>7</label>Institute of Dentistry, University of
+Eastern Finland, Kuopio, Finland</aff><author-notes><corresp id="corresp1-00220345221101321">S.E. Uribe, Department of Conservative
+Dentistry and Oral Health, Riga Stradins University, Dzirciema iela 20 office
+248, Rīga, LV-1007, Latvia. Email: <email>sergio.uribe@rsu.lv</email></corresp></author-notes><pub-date pub-type="epub"><day>2</day><month>6</month><year>2022</year></pub-date><pub-date pub-type="ppub"><month>10</month><year>2022</year></pub-date><volume>101</volume><issue>11</issue><issue-id pub-id-type="pmc-issue-id">418067</issue-id><issue-title>Special Issue on Data-Driven Analytics for Oral Health Care</issue-title><fpage>1307</fpage><lpage>1313</lpage><pub-history><event event-type="pmc-release"><date><day>28</day><month>09</month><year>2022</year></date></event><event event-type="pmc-live"><date><day>29</day><month>09</month><year>2022</year></date></event><event event-type="pmc-last-change"><date iso-8601-date="2025-08-19 15:25:32.427"><day>19</day><month>08</month><year>2025</year></date></event></pub-history><permissions><copyright-statement>© International Association for Dental Research and American
+Association for Dental, Oral, and Craniofacial Research
+2022</copyright-statement><copyright-year>2022</copyright-year><copyright-holder content-type="society">International &amp; American Associations
+for Dental Research</copyright-holder><license><ali:license_ref xmlns:ali="http://www.niso.org/schemas/ali/1.0/" specific-use="textmining" content-type="ccbylicense">https://creativecommons.org/licenses/by/4.0/</ali:license_ref><license-p>This article is distributed under the terms of the Creative Commons
+Attribution 4.0 License (<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="uri" xlink:href="https://creativecommons.org/licenses/by/4.0/">https://creativecommons.org/licenses/by/4.0/</ext-link>) which permits
+any use, reproduction and distribution of the work without further
+permission provided the original work is attributed as specified on the SAGE
+and Open Access pages (<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="uri" xlink:href="https://us.sagepub.com/en-us/nam/open-access-at-sage">https://us.sagepub.com/en-us/nam/open-access-at-sage</ext-link>).</license-p></license></permissions><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pmc-pdf" xlink:href="10.1177_00220345221101321.pdf"><?pdf-name 10.1177_00220345221101321.pdf?><?pdf-size 518385?><?pdf-md5 5ddb01a84d67b00d8e00c17c3be26296?><?pdf-image-server-status NEVER_LOAD?><?pdf-cloudpmc-urn urn:app:e628/9516597/5ddb01a84d67/10.1177_00220345221101321.pdf?></self-uri><abstract><p>According to the FAIR principles, data produced by scientific research should be
+findable, accessible, interoperable, and reusable—for instance, to be used in
+machine learning algorithms. However, to date, there is no estimate of the
+quantity or quality of dental research data evaluated via the FAIR principles.
+We aimed to determine the availability of open data in dental research and to
+assess compliance with the FAIR principles (or FAIRness) of shared dental
+research data. We downloaded all available articles published in PubMed-indexed
+dental journals from 2016 to 2021 as open access from Europe PubMed Central. In
+addition, we took a random sample of 500 dental articles that were not open
+access through Europe PubMed Central. We assessed data sharing in the articles
+and compliance of shared data to the FAIR principles programmatically. Results
+showed that of 7,509 investigated articles, 112 (1.5%) shared data. The average
+(SD) level of compliance with the FAIR metrics was 32.6% (31.9%). The average
+for each metric was as follows: findability, 3.4 (2.7) of 7; accessibility, 1.0
+(1.0) of 3; interoperability, 1.1 (1.2) of 4; and reusability, 2.4 (2.6) of 10.
+No considerable changes in data sharing or quality of shared data occurred over
+the years. Our findings indicated that dental researchers rarely shared data,
+and when they did share, the FAIR quality was suboptimal. Machine learning
+algorithms could understand 1% of available dental research data. These
+undermine the reproducibility of dental research and hinder gaining the
+knowledge that can be gleaned from machine learning algorithms and
+applications.</p></abstract><kwd-group><kwd>deep learning, machine learning</kwd><kwd>open data</kwd><kwd>dental informatics</kwd><kwd>electronic dental records</kwd><kwd>outcomes research</kwd></kwd-group><custom-meta-group><custom-meta><meta-name>pmc-status-qastatus</meta-name><meta-value>0</meta-value></custom-meta><custom-meta><meta-name>pmc-status-live</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-status-embargo</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-status-released</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-open-access</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-olf</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-manuscript</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-legally-suppressed</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-pdf</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-supplement</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-pdf-only</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-suppress-copyright</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-real-version</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-scanned-article</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-preprint</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-in-epmc</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-license-ref</meta-name><meta-value>CC BY</meta-value></custom-meta><custom-meta><meta-name>typesetter</meta-name><meta-value>ts1</meta-value></custom-meta></custom-meta-group></article-meta></front><body><sec sec-type="intro" id="section1-00220345221101321"><title>Introduction</title><p>Data-driven dentistry integrates the multitude of data sources available at the
+levels of the individual (e.g., clinical records and wearable devices), setting
+(e.g., geospatial, provider-related data), and system (e.g., insurance, regulatory
+and legislative data) that affect clinical care processes (<xref rid="bibr28-00220345221101321" ref-type="bibr">Schwendicke and Krois 2022</xref>). Increased
+data availability combined with the ability to process them and the application of
+systems biology are transforming health care into proactive P4 medicine—that is,
+predictive, preventive, personalized, and participatory (<xref rid="bibr9-00220345221101321" ref-type="bibr">Hood and Flores 2012</xref>). Scientific
+publications contain the processed data summary. By dental research data, we refer
+to raw data collected by the study but not transformed or analyzed (<xref rid="bibr13-00220345221101321" ref-type="bibr">Lavrakas 2008</xref>). Although
+in the United States, the <xref rid="bibr21-00220345221101321" ref-type="bibr">National Institute of Dental and Craniofacial Research (2022)</xref> provides
+$337.2 million annually for dental research grants supporting 728 projects, open
+dental data sets are still rare. In the cases where dental data are available, the
+data are complex (<xref rid="bibr32-00220345221101321" ref-type="bibr">Tachalov et
+al. 2021</xref>), have restricted access (<xref rid="bibr37-00220345221101321" ref-type="bibr">Walji et al. 2022</xref>), or are in formats that
+limit their secondary use (<xref rid="bibr15-00220345221101321" ref-type="bibr">Liu
+et al. 2013</xref>; <xref rid="bibr19-00220345221101321" ref-type="bibr">Morris
+2019</xref>). Currently, machine learning (ML) algorithms (a subset of
+artificial intelligence) can generate further output data that may differ from the
+initial input data. For example, ML can create knowledge from big data—for example,
+detecting subtle changes in patterns that can predict pathologic changes before
+humans can detect them (<xref rid="bibr1-00220345221101321" ref-type="bibr">Ardila
+et al. 2019</xref>)—or find complex relationships between large amounts of data
+and multidimensional variables (<xref rid="bibr34-00220345221101321" ref-type="bibr">Uddin et al. 2019</xref>). Thus, ML-based techniques might provide a deeper and
+more detailed understanding of the complex interplay of factors that determine the
+oral health of individuals and communities, fostering new diagnostic, treatment, and
+prognostic techniques.</p><p>To enable ML-based techniques, research data need to be distributed so that machines
+can understand them. However, the raw data generated by research are rarely shared
+(<xref rid="bibr18-00220345221101321" ref-type="bibr">Miyakawa 2020</xref>). A
+large part of these valuable and quality clinical data is lost or kept without being
+reused (<xref rid="bibr3-00220345221101321" ref-type="bibr">Baker 2016</xref>). In
+2016, a diverse set of stakeholders from academia, industry, funding agencies, and
+publishers agreed on a set of principles to integrate big data analytics and
+artificial intelligence tools for scientific development (<xref rid="bibr39-00220345221101321" ref-type="bibr">Wilkinson et al. 2016</xref>). Thus, the FAIR
+principles were established, specifying that data produced by scientific research be
+findable, accessible, interoperable, and reusable (<xref rid="bibr39-00220345221101321" ref-type="bibr">Wilkinson et al. 2016</xref>). The FAIR
+principles represent “domain-independent, high-level principles that can be applied
+to a wide range of scholarly outputs” (e.g., research data; <xref rid="bibr39-00220345221101321" ref-type="bibr">Wilkinson et al. 2016</xref>). The FAIR data
+principles were designed for machines to understand and process data (i.e.,
+machine-actionable operations generated by research). Most research data are now
+produced by human researchers, and they must translate their results into a language
+that machines can understand. This process requires converting complex concepts into
+snippets of information that allow machines to connect them into networks and find
+patterns. Currently, a consensus has been reached on how the “FAIRness” of research
+data should be evaluated (<xref rid="bibr2-00220345221101321" ref-type="bibr">Bahim
+et al. 2020</xref>), and validated tools have been developed to assess the FAIR
+metrics of a given research data set objectively (<xref rid="bibr40-00220345221101321" ref-type="bibr">Wilkinson et al. 2019</xref>). Yet, to date,
+there is no estimate of the quantity and quality of dental research data evaluated
+with the FAIR criteria to assess the availability for ML processing of dental
+research data sets. Therefore, the objective of this research is first to determine
+the availability of open data in dental research and then to evaluate the FAIRness
+of the shared dental research data to estimate the proportion of open research
+dental data that ML algorithms could process.</p></sec><sec sec-type="methods" id="section2-00220345221101321"><title>Methods</title><p>This descriptive study was prepared with the STROBE guideline (<xref rid="bibr36-00220345221101321" ref-type="bibr">von Elm et al. 2007</xref>). The protocol is
+available at OSF Registries (<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://osf.io/zs5dk" ext-link-type="uri">https://osf.io/zs5dk</ext-link>). We used the
+Royal Society’s (2012) definitions of an open access (OA) publication: the available
+publication of research papers so that anyone can access and reuse them and open
+data research (i.e., accessible, usable, and assessable data).</p><sec id="section3-00220345221101321"><title>Data Sources and Study Selection</title><p>For OA articles, we used the Europe PubMed Central (EPMC) database. As of January
+2022, the EPMC contained 39.9 million abstracts and 7.5 million full-text
+articles from PubMed and PubMed Central (<xref rid="bibr5-00220345221101321" ref-type="bibr">EPMC 2021</xref>). Thus, the EPMC database is
+a valuable source for data-driven bibliographic dental research. The dental
+journals were selected by a list of PubMed-indexed dental journals provided by
+the <xref rid="bibr23-00220345221101321" ref-type="bibr">National Library of
+Medicine (2021</xref>; available in the Appendix). We included all articles
+published from 2016 to 2021 using the <italic toggle="yes">europepmc</italic> package in R
+(<xref rid="bibr14-00220345221101321" ref-type="bibr">Levchenko et al.
+2018</xref>). Only original scientific articles in English were included,
+excluding nonscientific articles, letters, and editorials. We downloaded all
+identified OA journal articles in full text from the EPMC and processed them
+with the <italic toggle="yes">metareadr</italic> R package (<xref rid="bibr30-00220345221101321" ref-type="bibr">Serghiou et al. 2021</xref>). While we
+assumed that OA articles available in the EPMC were more likely to contain open
+data (<xref rid="bibr25-00220345221101321" ref-type="bibr">Page et al.
+2022</xref>), we also checked non-OA journals. Thus, we randomly selected
+500 non-OA articles. We chose a sample size of 500 because it would provide an
+accurate estimate of data sharing in dental non-OA articles (2% to 3% margin of
+error and 95% confidence level), considering the prevalence of data sharing
+(&lt;10%) in OA articles and the total number of non-OA articles identified in
+the preliminary search.</p></sec><sec id="section4-00220345221101321"><title>Data Extraction</title><p>Data sharing in the retrieved OA dental articles (in XML format) and the 500
+non-OA dental articles (in PDF format) was assessed programmatically with the
+<italic toggle="yes">rtransparent</italic> package (<xref rid="bibr30-00220345221101321" ref-type="bibr">Serghiou et al. 2021</xref>). The text-mining
+search for open data sharing was done with the <italic toggle="yes">oddpub</italic> package
+in R (<xref rid="bibr26-00220345221101321" ref-type="bibr">Riedel et al.
+2020</xref>). Both packages identify whether a data/code-sharing statement
+is present, determine how data were shared, and extract the phrase in which this
+was detected. These text-mining algorithms detect data sharing where data were
+made available and circumvent claims of data sharing “upon request” or the
+equivalent.</p></sec><sec id="section5-00220345221101321"><title>Variables</title><p>We extracted the DOI (digital object identifier) when the open data set was
+available in an external repository or when it used the same DOI of the
+publication where the data were available as <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://journals.sagepub.com/doi/suppl/10.1177/00220345221101321" ext-link-type="uri">supplementary material</ext-link>.</p><p>To assess the FAIRness of the shared data objects programmatically, we employed
+the FAIR specification version 0.3d (<xref rid="bibr40-00220345221101321" ref-type="bibr">Wilkinson et al. 2019</xref>). The output of
+this tool provides 4 individual levels for each component of the FAIR principle
+(maximum points): findability (15), accessibility (9), interoperability (9), and
+reusability (15) for a maximum of 48 points (see <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://journals.sagepub.com/doi/suppl/10.1177/00220345221101321" ext-link-type="uri">Appendix</ext-link>).</p></sec><sec id="section6-00220345221101321"><title>Bias</title><p>To reduce the risk of bias, we manually checked the programmatically selected
+items, finding that the accuracy of the algorithm was 98.8% (95% CI, 98.5% to
+99.0%), with a sensitivity of 55.6% (95% CI, 48.4% to 62.7%) and a specificity
+100% (95% CI, 99.9% to 100%). The compliance with the FAIR principles for the
+data sets was evaluated programmatically with independently validated algorithms
+(<xref rid="bibr11-00220345221101321" ref-type="bibr">Koers et al.
+2020</xref>).</p></sec><sec id="section7-00220345221101321"><title>Analysis</title><p>We performed a descriptive analysis of compliance with FAIR maturity metrics for
+free data articles. FAIR-level differences between different journals and trend
+over time were explored visually. The R-script analysis is available at
+doi:10.5281/zenodo.6460190.</p></sec></sec><sec sec-type="results" id="section8-00220345221101321"><title>Results</title><p>All extracted data were harmonized into a unified data set (see Zenodo data
+repository at doi:10.5281/zenodo.6460190).</p><p>The search of the EPMC database retrieved 7,049 dental OA articles from 76 dental
+journals. Of 500 random non-OA publications, we obtained the full text of 460
+articles from 99 journals. From those 7,509 dental articles (OA + non-OA) with full
+texts, the text-mining algorithms indicated that 200 items were indexed by stating
+that they had data.</p><p>After manual removal of false positives (i.e., those that did not share data despite
+the algorithms indicating as much), the final number of articles with open data was
+112 (1.5%), of which 109 were OA articles and 3 were non-OA. These false positives
+occurred because the articles mentioned that they had the data sets but did not
+identify any repository. Seven journals accounted for 84.2% of the open data
+publications: <italic toggle="yes">BMC Oral Health</italic> (60%), <italic toggle="yes">Progress in
+Orthodontics</italic> (6.2%), <italic toggle="yes">International Journal of Implant
+Dentistry</italic> (4.5%), <italic toggle="yes">International Journal of Oral
+Science</italic> (4.5%), <italic toggle="yes">Clinical and Experimental Dental
+Research</italic> (3.6%), <italic toggle="yes">Journal of Dental Research</italic> (2.7%),
+and <italic toggle="yes">Journal of Clinical Periodontology</italic> (2.7%). The remaining 144
+journals had no open data available. The percentage of publications with open data
+available was 11.6% for 2016 to 2018 and 21.3% for 2019 to 2021. <xref rid="table1-00220345221101321" ref-type="table">Table 1</xref> shows details of
+the articles analyzed according to open data availability.</p><table-wrap position="float" id="table1-00220345221101321" orientation="portrait"><label>Table 1.</label><caption><p>Availability of Open Data by Journal and Year.</p></caption><alternatives><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="float" orientation="portrait" xlink:href="10.1177_00220345221101321-table1.jpg"><?image-name 10.1177_00220345221101321-table1.jpg?><?image-size 162061?><?image-md5 24577b59367fdf8a8d91906d391be658?><?image-image-server-status LOAD_COMPLETED?><?image-original-height 1618?><?image-original-width 1040?><?image-scaled-height 1078?><?image-scaled-width 693?><?image-cloudpmc-urn urn:cdn:blobs/e628/9516597/24577b59367f/10.1177_00220345221101321-table1.jpg?><?thumb-name 10.1177_00220345221101321-table1.gif?><?thumb-size 13902?><?thumb-md5 f81c282bd43fcd734178eaae5cb9e703?><?thumb-image-server-status NEVER_LOAD?><?thumb-scaled-height 156?><?thumb-scaled-width 100?><?thumb-cloudpmc-urn urn:cdn:blobs/e628/9516597/f81c282bd43f/10.1177_00220345221101321-table1.gif?></graphic><table frame="hsides" rules="groups"><colgroup span="1"><col align="left" span="1"/><col align="char" char="." span="1"/><col align="char" char="." span="1"/></colgroup><thead><tr><th rowspan="1" colspan="1"/><th align="center" colspan="2" rowspan="1">Open Data Available,
+<italic toggle="yes">n</italic> (%)</th></tr><tr><th rowspan="1" colspan="1"/><th align="center" rowspan="1" colspan="1">No (<italic toggle="yes">n</italic> = 7,437)</th><th align="center" rowspan="1" colspan="1">Yes (<italic toggle="yes">n</italic> = 112)</th></tr></thead><tbody><tr><td rowspan="1" colspan="1">Journal</td><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1"/></tr><tr><td rowspan="1" colspan="1"> <italic toggle="yes">BMC Oral Health</italic></td><td rowspan="1" colspan="1">1,724 (23)</td><td rowspan="1" colspan="1">67 (60)</td></tr><tr><td rowspan="1" colspan="1"> <italic toggle="yes">Prog Orthod</italic></td><td rowspan="1" colspan="1">253 (3.4)</td><td rowspan="1" colspan="1">7 (6.2)</td></tr><tr><td rowspan="1" colspan="1"> <italic toggle="yes">Int J Implant Dent</italic></td><td rowspan="1" colspan="1">350 (4.7)</td><td rowspan="1" colspan="1">5 (4.5)</td></tr><tr><td rowspan="1" colspan="1"> <italic toggle="yes">Int J Oral Sci</italic></td><td rowspan="1" colspan="1">198 (2.7)</td><td rowspan="1" colspan="1">5 (4.5)</td></tr><tr><td rowspan="1" colspan="1"> <italic toggle="yes">Clin Exp Dent Res</italic></td><td rowspan="1" colspan="1">387 (5.2)</td><td rowspan="1" colspan="1">4 (3.6)</td></tr><tr><td rowspan="1" colspan="1"> <italic toggle="yes">J Dent Res</italic></td><td rowspan="1" colspan="1">77 (1.0)</td><td rowspan="1" colspan="1">3 (2.7)</td></tr><tr><td rowspan="1" colspan="1"> <italic toggle="yes">J Clin Periodontol</italic></td><td rowspan="1" colspan="1">68 (0.9)</td><td rowspan="1" colspan="1">3 (2.7)</td></tr><tr><td rowspan="1" colspan="1"> <italic toggle="yes">Head Face Med</italic></td><td rowspan="1" colspan="1">194 (2.6)</td><td rowspan="1" colspan="1">2 (1.8)</td></tr><tr><td rowspan="1" colspan="1"> <italic toggle="yes">J Appl Oral Sci</italic></td><td rowspan="1" colspan="1">483 (6.5)</td><td rowspan="1" colspan="1">2 (1.8)</td></tr><tr><td rowspan="1" colspan="1"> <italic toggle="yes">Med Oral Patol Oral Cir Bucal</italic></td><td rowspan="1" colspan="1">639 (8.6)</td><td rowspan="1" colspan="1">2 (1.8)</td></tr><tr><td rowspan="1" colspan="1"> <italic toggle="yes">Mol Oral Microbiol</italic></td><td rowspan="1" colspan="1">12 (0.2)</td><td rowspan="1" colspan="1">2 (1.8)</td></tr><tr><td rowspan="1" colspan="1"> <italic toggle="yes">Cranio</italic></td><td rowspan="1" colspan="1">3 (&lt;0.1)</td><td rowspan="1" colspan="1">1 (0.9)</td></tr><tr><td rowspan="1" colspan="1"> <italic toggle="yes">Eur J Oral Sci</italic></td><td rowspan="1" colspan="1">28 (0.4)</td><td rowspan="1" colspan="1">1 (0.9)</td></tr><tr><td rowspan="1" colspan="1"> <italic toggle="yes">Eur J Orthod</italic></td><td rowspan="1" colspan="1">22 (0.3)</td><td rowspan="1" colspan="1">1 (0.9)</td></tr><tr><td rowspan="1" colspan="1"> <italic toggle="yes">J Oral Pathol Med</italic></td><td rowspan="1" colspan="1">15 (0.2)</td><td rowspan="1" colspan="1">1 (0.9)</td></tr><tr><td rowspan="1" colspan="1"> <italic toggle="yes">J Oral Rehabil</italic></td><td rowspan="1" colspan="1">62 (0.8)</td><td rowspan="1" colspan="1">1 (0.9)</td></tr><tr><td rowspan="1" colspan="1"> <italic toggle="yes">J Orofac Orthop</italic></td><td rowspan="1" colspan="1">34 (0.5)</td><td rowspan="1" colspan="1">1 (0.9)</td></tr><tr><td rowspan="1" colspan="1"> <italic toggle="yes">J Periodontal Res</italic></td><td rowspan="1" colspan="1">30 (0.4)</td><td rowspan="1" colspan="1">1 (0.9)</td></tr><tr><td rowspan="1" colspan="1"> <italic toggle="yes">Odontology</italic></td><td rowspan="1" colspan="1">45 (0.6)</td><td rowspan="1" colspan="1">1 (0.9)</td></tr><tr><td rowspan="1" colspan="1"> <italic toggle="yes">Oral Dis</italic></td><td rowspan="1" colspan="1">86 (1.2)</td><td rowspan="1" colspan="1">1 (0.9)</td></tr><tr><td rowspan="1" colspan="1"> <italic toggle="yes">Periodontol 2000</italic></td><td rowspan="1" colspan="1">20 (0.3)</td><td rowspan="1" colspan="1">1 (0.9)</td></tr><tr><td rowspan="1" colspan="1"> Other (144 journals)</td><td rowspan="1" colspan="1">2,707 (36.4)</td><td rowspan="1" colspan="1">0 (0)</td></tr><tr><td rowspan="1" colspan="1">Publication year</td><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1"> </td></tr><tr><td rowspan="1" colspan="1"> 2016</td><td rowspan="1" colspan="1">733 (9.9)</td><td rowspan="1" colspan="1">14 (12)</td></tr><tr><td rowspan="1" colspan="1"> 2017</td><td rowspan="1" colspan="1">815 (11)</td><td rowspan="1" colspan="1">8 (7.1)</td></tr><tr><td rowspan="1" colspan="1"> 2018</td><td rowspan="1" colspan="1">1,117 (15)</td><td rowspan="1" colspan="1">18 (16)</td></tr><tr><td rowspan="1" colspan="1"> 2019</td><td rowspan="1" colspan="1">1,018 (14)</td><td rowspan="1" colspan="1">19 (17)</td></tr><tr><td rowspan="1" colspan="1"> 2020</td><td rowspan="1" colspan="1">1,556 (21)</td><td rowspan="1" colspan="1">15 (13)</td></tr><tr><td rowspan="1" colspan="1"> 2021</td><td rowspan="1" colspan="1">2,195 (30)</td><td rowspan="1" colspan="1">38 (34)</td></tr><tr><td rowspan="1" colspan="1"> 2022</td><td rowspan="1" colspan="1">3 (&lt;0.1)</td><td rowspan="1" colspan="1">0 (0)</td></tr></tbody></table></alternatives><table-wrap-foot><fn id="table-fn1-00220345221101321"><p>Ordered by number of open data articles available.</p></fn></table-wrap-foot></table-wrap><p>The average (SD) level of compliance with FAIR metrics was 32.6% (31.9%). The average
+for each metric was as follows: findability, 3.4 (2.7) of 7; accessibility, 1.0
+(1.0) of 3; interoperability, 1.1 (1.2) of 4; and reusability, 2.4 (2.6) of 10. The
+compliance by metric is shown in <xref rid="table2-00220345221101321" ref-type="table">Table 2</xref>, which also details the results by
+journal (for those with &gt;3 articles with open data) and by year. We detected no
+differences by journal or year.</p><table-wrap position="float" id="table2-00220345221101321" orientation="portrait"><label>Table 2.</label><caption><p>Summary of FAIR Metrics.</p></caption><alternatives><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="float" orientation="portrait" xlink:href="10.1177_00220345221101321-table2.jpg"><?image-name 10.1177_00220345221101321-table2.jpg?><?image-size 102843?><?image-md5 b50a8527874effb3d98c54cad365c835?><?image-image-server-status LOAD_COMPLETED?><?image-original-height 1201?><?image-original-width 1040?><?image-scaled-height 800?><?image-scaled-width 693?><?image-cloudpmc-urn urn:cdn:blobs/e628/9516597/b50a8527874e/10.1177_00220345221101321-table2.jpg?><?thumb-name 10.1177_00220345221101321-table2.gif?><?thumb-size 11907?><?thumb-md5 fcca86a8e95e0af87d9f63d8984fba4d?><?thumb-image-server-status NEVER_LOAD?><?thumb-scaled-height 115?><?thumb-scaled-width 100?><?thumb-cloudpmc-urn urn:cdn:blobs/e628/9516597/fcca86a8e95e/10.1177_00220345221101321-table2.gif?></graphic><table frame="hsides" rules="groups"><colgroup span="1"><col align="left" span="1"/><col align="char" char="." span="1"/><col align="char" char="." span="1"/><col align="char" char="." span="1"/></colgroup><thead><tr><th rowspan="1" colspan="1"/><th align="center" rowspan="1" colspan="1">
+<italic toggle="yes">n</italic>
+</th><th align="center" rowspan="1" colspan="1">Mean, %</th><th align="center" rowspan="1" colspan="1">SD, %</th></tr></thead><tbody><tr><td rowspan="1" colspan="1">FAIRness</td><td rowspan="1" colspan="1">112</td><td rowspan="1" colspan="1">32.6</td><td rowspan="1" colspan="1">31.9</td></tr><tr><td rowspan="1" colspan="1">FAIR metrics</td><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1"> </td></tr><tr><td rowspan="1" colspan="1"> Findability</td><td rowspan="1" colspan="1">112</td><td rowspan="1" colspan="1">48.6</td><td rowspan="1" colspan="1">38.6</td></tr><tr><td rowspan="1" colspan="1"> Accessibility</td><td rowspan="1" colspan="1">112</td><td rowspan="1" colspan="1">31.7</td><td rowspan="1" colspan="1">33.3</td></tr><tr><td rowspan="1" colspan="1"> Interoperability</td><td rowspan="1" colspan="1">112</td><td rowspan="1" colspan="1">27.0</td><td rowspan="1" colspan="1">30.0</td></tr><tr><td rowspan="1" colspan="1"> Reusability</td><td rowspan="1" colspan="1">112</td><td rowspan="1" colspan="1">24.0</td><td rowspan="1" colspan="1">26.0</td></tr><tr><td rowspan="1" colspan="1">Journal</td><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1"> </td></tr><tr><td rowspan="1" colspan="1"> <italic toggle="yes">Prog Orthod</italic></td><td rowspan="1" colspan="1">7</td><td rowspan="1" colspan="1">41.4</td><td rowspan="1" colspan="1">35.5</td></tr><tr><td rowspan="1" colspan="1"> <italic toggle="yes">BMC Oral Health</italic></td><td rowspan="1" colspan="1">67</td><td rowspan="1" colspan="1">37.7</td><td rowspan="1" colspan="1">32.5</td></tr><tr><td rowspan="1" colspan="1"> <italic toggle="yes">Int J Implant Dent</italic></td><td rowspan="1" colspan="1">5</td><td rowspan="1" colspan="1">32.4</td><td rowspan="1" colspan="1">38.9</td></tr><tr><td rowspan="1" colspan="1"> Other<sup>
+<xref rid="table-fn3-00220345221101321" ref-type="table-fn">a</xref>
+</sup></td><td rowspan="1" colspan="1">18</td><td rowspan="1" colspan="1">28.3</td><td rowspan="1" colspan="1">29.9</td></tr><tr><td rowspan="1" colspan="1"> <italic toggle="yes">Int J Oral Sci</italic></td><td rowspan="1" colspan="1">5</td><td rowspan="1" colspan="1">18.2</td><td rowspan="1" colspan="1">31.8</td></tr><tr><td rowspan="1" colspan="1"> <italic toggle="yes">Clin Exp Dent Res</italic></td><td rowspan="1" colspan="1">4</td><td rowspan="1" colspan="1">11.0</td><td rowspan="1" colspan="1">8.1</td></tr><tr><td rowspan="1" colspan="1"> <italic toggle="yes">J Clin Periodontol</italic></td><td rowspan="1" colspan="1">3</td><td rowspan="1" colspan="1">4.0</td><td rowspan="1" colspan="1">0.0</td></tr><tr><td rowspan="1" colspan="1"> <italic toggle="yes">J Dent Res</italic></td><td rowspan="1" colspan="1">3</td><td rowspan="1" colspan="1">4.0</td><td rowspan="1" colspan="1">0.0</td></tr><tr><td rowspan="1" colspan="1">Year</td><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1"> </td></tr><tr><td rowspan="1" colspan="1"> 2016</td><td rowspan="1" colspan="1">14</td><td rowspan="1" colspan="1">44.0</td><td rowspan="1" colspan="1">34.0</td></tr><tr><td rowspan="1" colspan="1"> 2017</td><td rowspan="1" colspan="1">8</td><td rowspan="1" colspan="1">31.8</td><td rowspan="1" colspan="1">34.8</td></tr><tr><td rowspan="1" colspan="1"> 2018</td><td rowspan="1" colspan="1">18</td><td rowspan="1" colspan="1">28.4</td><td rowspan="1" colspan="1">32.1</td></tr><tr><td rowspan="1" colspan="1"> 2019</td><td rowspan="1" colspan="1">19</td><td rowspan="1" colspan="1">35.1</td><td rowspan="1" colspan="1">33.6</td></tr><tr><td rowspan="1" colspan="1"> 2020</td><td rowspan="1" colspan="1">15</td><td rowspan="1" colspan="1">24.1</td><td rowspan="1" colspan="1">27.8</td></tr><tr><td rowspan="1" colspan="1"> 2021</td><td rowspan="1" colspan="1">38</td><td rowspan="1" colspan="1">32.5</td><td rowspan="1" colspan="1">32.0</td></tr></tbody></table></alternatives><table-wrap-foot><fn id="table-fn2-00220345221101321"><p>FAIR, findable, accessible, interoperable, and reusable.</p></fn><fn id="table-fn3-00220345221101321"><label>a</label><p>Those with &lt;3 articles.</p></fn></table-wrap-foot></table-wrap><p>The percentages of moderate or advanced compliance were as follows: findability,
+42.6%; accessibility, 37.5%; interoperability, 31.3%; and reusability, 35.7% (<xref rid="fig1-00220345221101321" ref-type="fig">Fig. 1</xref>).</p><fig position="float" id="fig1-00220345221101321" orientation="portrait"><label>Figure 1.</label><caption><p>FAIR level by metric.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="float" orientation="portrait" xlink:href="10.1177_00220345221101321-fig1.jpg"><?image-name 10.1177_00220345221101321-fig1.jpg?><?image-size 68087?><?image-md5 8e541fc6030ec1ded29bf3db7ad0e7f4?><?image-image-server-status LOAD_COMPLETED?><?image-original-height 892?><?image-original-width 956?><?image-scaled-height 594?><?image-scaled-width 637?><?image-cloudpmc-urn urn:cdn:blobs/e628/9516597/8e541fc6030e/10.1177_00220345221101321-fig1.jpg?><?thumb-name 10.1177_00220345221101321-fig1.gif?><?thumb-size 13046?><?thumb-md5 cfbd0e05f3e22dddff440fc78be5f05e?><?thumb-image-server-status NEVER_LOAD?><?thumb-scaled-height 93?><?thumb-scaled-width 100?><?thumb-cloudpmc-urn urn:cdn:blobs/e628/9516597/cfbd0e05f3e2/10.1177_00220345221101321-fig1.gif?></graphic></fig><p>The detail of compliance for each metric of maturity by journal and year is shown in
+<xref rid="fig2-00220345221101321" ref-type="fig">Figure 2A</xref> and <xref rid="fig2-00220345221101321" ref-type="fig">B</xref>, where the breakdown is by
+journal (those with &lt;3 publications are grouped into “other”).</p><fig position="float" id="fig2-00220345221101321" orientation="portrait"><label>Figure 2.</label><caption><p>FAIR levels by (<bold>A</bold>) year and (<bold>B</bold>) journal.
+(<bold>C</bold>) FAIR maturity indicators. FAIR, findable, accessible,
+interoperable, and reusable.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="float" orientation="portrait" xlink:href="10.1177_00220345221101321-fig2.jpg"><?image-name 10.1177_00220345221101321-fig2.jpg?><?image-size 142880?><?image-md5 a04e9994f6554c9db76483caa51f3bd0?><?image-image-server-status LOAD_COMPLETED?><?image-original-height 1668?><?image-original-width 2005?><?image-scaled-height 556?><?image-scaled-width 668?><?image-cloudpmc-urn urn:cdn:blobs/e628/9516597/a04e9994f655/10.1177_00220345221101321-fig2.jpg?><?thumb-name 10.1177_00220345221101321-fig2.gif?><?thumb-size 17083?><?thumb-md5 aff55d8d61fb2b75f84ae58efa81d0f3?><?thumb-image-server-status NEVER_LOAD?><?thumb-scaled-height 83?><?thumb-scaled-width 100?><?thumb-cloudpmc-urn urn:cdn:blobs/e628/9516597/aff55d8d61fb/10.1177_00220345221101321-fig2.gif?></graphic></fig><p>When the level of compliance with the FAIR maturity indices was examined, the one
+with the highest compliance at the advanced and moderate levels was “Data are
+assigned a globally unique identifier” (100%), followed by “Data are accessible
+through a standardized communication protocol” and “Metadata include provenance
+information about data creation or generation,” both with 50%. Maturity rates that
+had less compliance were “Metadata contain access level and access conditions of the
+data” (10.7%), “Data are available in a file format recommended by the target
+research community” (25.9%) and “Metadata include links between the data and their
+related entities” (31.2%; <xref rid="fig2-00220345221101321" ref-type="fig">Fig.
+2C</xref>).</p></sec><sec sec-type="discussion" id="section9-00220345221101321"><title>Discussion</title><p>We found that 1.5% of the publications had open data available and the proportion
+remained constant from 2016 to 2020 with an increase in 2021. Data sharing was more
+common in OA than in non-OA articles. Findability, accessibility, interoperability,
+and reusability of the shared data were often suboptimal, and no improvement
+occurred over the years. When compliance with the FAIR principles was evaluated, it
+was 32.6%, with low levels for all principles. Using the same programming algorithm,
+<xref rid="bibr30-00220345221101321" ref-type="bibr">Serghiou et al.
+(2021)</xref> found that 68 (20%) of 349 biomedical articles available in PubMed
+had a data-sharing statement. The algorithm used to extract data availability
+obtained similar accuracy to that reported, with a propensity for false positives.
+Similar to Serghiou et al., <xref rid="bibr38-00220345221101321" ref-type="bibr">Wallach et al. (2018)</xref> noted that 19 (18.3%) of 104 biomedical articles
+available in PubMed published between 2015 and 2017 had data available. However,
+while they cited an upward trend in the availability of research data, we found that
+the number of publications reporting open data in dental journals has remained
+constant at 1.5%. There are no previous publications about data quality based on the
+FAIR principles, given that the development of the programming algorithms is very
+recent. Hence, our results provide a first approximation of the quality of open
+dental research data available to date.</p><p>Overall, the finding that few research data are available in dentistry and that what
+is available is of low quality may have 2 significant consequences: the impact on
+reproducibility and the impact on ML applications. First, it means that the
+replicability of the available dental research results is limited and low. Low
+replicability implies that some results may contain errors or biases very difficult
+to detect without the original data. A survey of the statistical errors in
+microleakage studies in operative dentistry found that when the raw data are
+available for independent validation, the conclusions had to be altered for 15.4% of
+these reanalyzed studies (<xref rid="bibr16-00220345221101321" ref-type="bibr">Lucena et al. 2011</xref>). However, despite their potential for improving and
+correcting scientific knowledge, these kinds of reanalyses are rarely conducted or
+published even if data are provided. Also, replicability increases confidence in the
+scientific process (<xref rid="bibr20-00220345221101321" ref-type="bibr">National
+Academies of Sciences, Engineering, and Medicine 2019</xref>), which could serve
+to decrease propagation or limit the effects of misinformation. Second, our results
+provide a machine perspective on data availability. So far, data sharing has had
+little effect, as reanalysis by other researchers is rare (<xref rid="bibr35-00220345221101321" ref-type="bibr">Vazquez et al. 2021</xref>). However, the advent
+of ML algorithms may change this situation, allowing the reuse of available data.
+While data management and dissemination are crucial to research, the development of
+ML algorithms has extended this stewardship with the concept of
+machine-actionability. FAIR requires that “the machine understands what we mean” in
+simple terms. Within the FAIR metrics, there are 2 critical indicators—“Metadata are
+offered in such a way that they can be retrieved by machines” and “Data are
+available in a file format recommended by the target research community”—that have
+the level of advanced/moderate at 45.5% and 33.9% of the available data. In other
+words, machines could understand and access &lt;1% of the data generated by dental
+research. If the data were shared in a machine-understandable manner, it could be
+used, for example, to independently validate the performance of ML algorithms and
+detect potential biases by providing patient data in different locations for
+different procedures.</p><p>Our study has some limitations. Although we restricted the sample to journal articles
+classified by the EPMC, it may have included some articles (e.g., commentaries) that
+cannot be expected to share data. In addition, the performance of text-mining
+algorithms has not been explicitly validated with articles published in dental
+journals, and our small validation sample indicated that the algorithms may have
+under- or overestimated data sharing. Some articles stated that they had open data
+available but instead provided the PDFs of the peer review process, while others
+claimed to have data available but did not provide any other information on where to
+locate these data. These situations can be solved by adhering to a definition of
+research data or by the journals stating their requirements for peer review. A
+recent editorial by <xref rid="bibr29-00220345221101321" ref-type="bibr">Schwendicke
+et al. (2022)</xref> offers some solutions: enforcing open data and code,
+realigning incentives for peer review, establishing standards and norms for data and
+data analysis, and encouraging authors to make data and code testable, even if not
+accessible. The fact that we found few publications with available data suggests
+that incentives for researchers should be realigned. For example, the <xref rid="bibr27-00220345221101321" ref-type="bibr">Royal Society (2012)</xref>
+proposes, among other things, that “assessment of university research should reward
+the development of open data on the same scale as journal articles and other
+publications.” Finally, our research was limited to data sets associated with
+published research. However, there is potential for research on data available in
+open data sets, such as data<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://setsearch.research.google.com" ext-link-type="uri">setsearch.research.google.com</ext-link> or Kaggle, or closed data sets, such
+as BigMouth Dental Data Repository (<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://bigmouth.uth.edu/" ext-link-type="uri">https://bigmouth.uth.edu/</ext-link>).</p><p>During the manual data examination, we found some that shared peer reviews as
+research data, while in other cases, we found repositories that contained patients’
+personal information. In most cases, it was not possible to identify the data
+coding. Thus, good data management practices should be promoted in the training of
+researchers and their appropriate communication. What can a researcher do to improve
+the FAIRness of the data? While there are numerous FAIR research guidelines
+available, the highest-scoring article offers some practical and straightforward
+tips. <xref rid="bibr4-00220345221101321" ref-type="bibr">Choi et al. (2020)</xref>
+shared the data associated with their publication through a repository (<xref rid="bibr10-00220345221101321" ref-type="bibr">Kim et al. 2020</xref>),
+consisting of the spreadsheet of the raw data hosted in the general Zenodo
+repository. This repository automatically adds metadata that substantially improve
+the FAIRness of the data. In our experience with other repositories, not all
+automatically add these metadata, so choosing a repository is crucial. This data set
+could have increased its score if it had shared the data in an open format, such as
+comma-separated values, instead of a proprietary one, such as xlsx. However, having
+shared the raw data is already a significant advance. If there are apprehensions
+about disclosing personal information, software packages can perform this task, such
+as anonymizer for R (<xref rid="bibr8-00220345221101321" ref-type="bibr">Hendricks
+2015</xref>). In this regard, the <xref rid="bibr27-00220345221101321" ref-type="bibr">Royal Society (2012)</xref> suggests that this
+issue can be improved on several levels. Universities should make data sharing the
+default policy, limiting the option not to share when it is not optimal for the
+return on public investment. Also, universities should consider the incentives and
+rewards for data sharing and publications at the same level.</p><p>At the researcher level, recent results show that researchers are willing to share
+data. A survey conducted by <xref rid="bibr31-00220345221101321" ref-type="bibr">Spallek et al. (2019)</xref>, all 42 dental researchers responded that data
+sharing should be promoted and facilitated. Also, 27 (64%) indicated that they have
+been required to share data through a data repository.</p><p>The major concerns are the protection of the participants’ data and doubts about the
+appropriate use of the data. Funding bodies in the United States (<xref rid="bibr22-00220345221101321" ref-type="bibr">National Institutes of Health
+2022</xref>) and Europe (<xref rid="bibr6-00220345221101321" ref-type="bibr">European Research Council 2021</xref>) are starting to require publicly funded
+research to declare the data management plan and release the data. Thus, a recent
+initiative is the National Institutes of Health’s new Scientific Data Sharing
+website at <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://sharing.nih.gov/" ext-link-type="uri">https://sharing.nih.gov/</ext-link>. At the journal level, the move is toward
+adopting 1 of 3 strategies for data transparency rigor:</p><list list-type="simple" id="list1-00220345221101321"><list-item><p><italic toggle="yes">Disclosure:</italic> the article must state whether the data
+supporting the results are available.</p></list-item><list-item><p><italic toggle="yes">Mandate:</italic> the article must deposit the data supporting the
+results in a trusted repository.</p></list-item><list-item><p><italic toggle="yes">Verify:</italic> shared data must be made available to a third party
+to verify that data can be used to replicate findings in the article.</p></list-item></list><p>Additionally, <xref rid="bibr29-00220345221101321" ref-type="bibr">Schwendicke et al.
+(2022)</xref> suggest that the code of the analyses be made available, a
+suggestion that we share. Schwendicke et al. suggest 5 possibilities: 1) enforce
+open data and open code; 2) realign incentives for peer review; 3) establish
+standards and norms for data and advanced data analyses in dentistry on which to
+build; 4) push for authors to make data and code testable, even if not accessible;
+and 5) engage additional reviewers. For data sets that can be used for ML but cannot
+be shared for confidentiality reasons, federated learning can also be used.
+Federated learning has emerged as a prospective solution that facilitates
+distributed collaborative learning without disclosing original training data (<xref rid="bibr33-00220345221101321" ref-type="bibr">Truong et al. 2021</xref>).</p><p>Some disciplines are more open to sharing data—for example, climate science, where it
+is customary to contribute to large open data repositories (<xref rid="bibr7-00220345221101321" ref-type="bibr">Grinspan and Worker 2021</xref>). Although there
+are privacy constraints in medicine, medical research data should be as open as
+possible and as closed as necessary (<xref rid="bibr12-00220345221101321" ref-type="bibr">Landi et al. 2020</xref>). Accordingly, there are
+guidelines available that detail, among other benefits, improving the monitoring of
+drug safety and efficacy, accelerating innovation, and facilitating secondary data
+analysis to explore new scientific questions (<xref rid="bibr17-00220345221101321" ref-type="bibr">Mello et al. 2013</xref>). Also, open science
+practices, such as data sharing following the FAIR principles, increase citizens’
+trust in science, promoting their participation in scientific studies, data
+collection, and science funding (<xref rid="bibr24-00220345221101321" ref-type="bibr">OECD 2018</xref>).</p><p>The availability of quality research data would increase confidence in results and
+encourage “informed users” to decrease the asymmetry of information among
+researchers, clinicians, and the general public. The use of the FAIR principles
+would also allow humans and machines to access research data, which would increase
+the tools available to explore the complex web of large multidimensional variables
+that explain people’s health. This machine-actionable research data would strengthen
+the development of data-driven dentistry and contribute to the ultimate goal of
+dentistry: to improve people’s health and quality of life.</p></sec><sec sec-type="supplementary-material" id="section10-00220345221101321" specific-use="figshare"><title>Supplemental Material</title><supplementary-material id="suppl1-00220345221101321" position="float" content-type="local-data" orientation="portrait"><caption><title>sj-rtf-1-jdr-10.1177_00220345221101321 – Supplemental material for Dental
+Research Data Availability and Quality According to the FAIR
+Principles</title></caption><media xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="sj-rtf-1-jdr-10.1177_00220345221101321.rtf" position="float" orientation="portrait"><?suppdata-name sj-rtf-1-jdr-10.1177_00220345221101321.rtf?><?suppdata-size 154373?><?suppdata-md5 26d8b854c42008e881364e2b733e1751?><?suppdata-image-server-status NEVER_LOAD?><?suppdata-mime-type text?><?suppdata-mime-sub-type rtf?><?suppdata-cloudpmc-urn urn:app:e628/9516597/26d8b854c420/sj-rtf-1-jdr-10.1177_00220345221101321.rtf?><caption><p>Click here for additional data file.</p></caption></media><p>Supplemental material, sj-rtf-1-jdr-10.1177_00220345221101321 for Dental Research
+Data Availability and Quality According to the FAIR Principles by S.E. Uribe, A.
+Sofi-Mahmudi, E. Raittio, I. Maldupa and B. Vilne in Journal of Dental
+Research</p></supplementary-material></sec><sec id="section11-00220345221101321"><title>Author Contributions</title><p>S.E. Uribe, contributed to conception, design, data acquisition, analysis, and
+interpretation, drafted and critically revised the manuscript; A. Sofi-Mahmudi, E.
+Raittio, contributed to design, data acquisition, analysis, and interpretation,
+drafted and critically revised the manuscript; I. Maldupa, B. Vilne, contributed to
+conception and data interpretation, critically revised the manuscript. All authors
+gave final approval and agree to be accountable for all aspects of the work.</p></sec></body><back><fn-group><fn fn-type="COI-statement"><p><bold>Declaration of Conflicting Interests:</bold> The authors declared no potential conflicts of interest with respect to the
+research, authorship, and/or publication of this article.</p></fn><fn fn-type="financial-disclosure"><p><bold>Funding:</bold> The authors disclosed receipt of the following financial support for the
+research, authorship, and/or publication of this article: This research was
+funded by MikroTik-RSU to S.E. Uribe (toward implementing the RSU data
+repository and the FAIR data management principles). S.E. Uribe also
+acknowledges financial support from the European Union’s Horizon 2020 Research
+and Innovation Programme (grant 857287).</p></fn><fn fn-type="other"><p><bold>ORCID iDs:</bold> S.E. Uribe <inline-graphic xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="10.1177_00220345221101321-img1.jpg"><?image-name 10.1177_00220345221101321-img1.jpg?><?image-size 22393?><?image-md5 07d6c7e3d54f76ae8d6885dc47153812?><?image-image-server-status NEVER_LOAD?><?image-cloudpmc-urn urn:cdn:blobs/e628/9516597/07d6c7e3d54f/10.1177_00220345221101321-img1.jpg?></inline-graphic>
+<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://orcid.org/0000-0003-0684-2025" ext-link-type="uri">https://orcid.org/0000-0003-0684-2025</ext-link></p><p>A. Sofi-Mahmudi <inline-graphic xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="10.1177_00220345221101321-img1.jpg"><?image-name 10.1177_00220345221101321-img1.jpg?><?image-size 22393?><?image-md5 07d6c7e3d54f76ae8d6885dc47153812?><?image-image-server-status NEVER_LOAD?><?image-cloudpmc-urn urn:cdn:blobs/e628/9516597/07d6c7e3d54f/10.1177_00220345221101321-img1.jpg?></inline-graphic>
+<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://orcid.org/0000-0001-6829-0823" ext-link-type="uri">https://orcid.org/0000-0001-6829-0823</ext-link></p><p>E. Raittio <inline-graphic xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="10.1177_00220345221101321-img1.jpg"><?image-name 10.1177_00220345221101321-img1.jpg?><?image-size 22393?><?image-md5 07d6c7e3d54f76ae8d6885dc47153812?><?image-image-server-status NEVER_LOAD?><?image-cloudpmc-urn urn:cdn:blobs/e628/9516597/07d6c7e3d54f/10.1177_00220345221101321-img1.jpg?></inline-graphic>
+<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://orcid.org/0000-0002-9258-9355" ext-link-type="uri">https://orcid.org/0000-0002-9258-9355</ext-link></p></fn><fn fn-type="other"><p><bold>Data Availability Statement:</bold> The data and R analysis script that support the findings of this study are
+available in the Zenodo repository: doi:10.5281/zenodo.6460190.</p></fn><fn fn-type="supplementary-material"><p>A supplemental appendix to this article is available online.</p></fn></fn-group><ref-list><title>References</title><ref id="bibr1-00220345221101321"><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<name name-style="western"><surname>Ardila</surname><given-names>D</given-names></name>
+<name name-style="western"><surname>Kiraly</surname><given-names>AP</given-names></name>
+<name name-style="western"><surname>Bharadwaj</surname><given-names>S</given-names></name>
+<name name-style="western"><surname>Choi</surname><given-names>B</given-names></name>
+<name name-style="western"><surname>Reicher</surname><given-names>JJ</given-names></name>
+<name name-style="western"><surname>Peng</surname><given-names>L</given-names></name>
+<name name-style="western"><surname>Tse</surname><given-names>D</given-names></name>
+<name name-style="western"><surname>Etemadi</surname><given-names>M</given-names></name>
+<name name-style="western"><surname>Ye</surname><given-names>W</given-names></name>
+<name name-style="western"><surname>Corrado</surname><given-names>G</given-names></name>
+</person-group>, <etal>et al</etal>. <year>2019</year>.
+<article-title>End-to-end lung cancer screening with three-dimensional deep
+learning on low-dose chest computed tomography</article-title>. <source>Nat
+Med</source>.
+<volume>25</volume>(<issue>6</issue>):<fpage>954</fpage>–<lpage>961</lpage>.<pub-id pub-id-type="pmid">31110349</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1038/s41591-019-0447-x</pub-id></mixed-citation></ref><ref id="bibr2-00220345221101321"><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<name name-style="western"><surname>Bahim</surname><given-names>C</given-names></name>
+<name name-style="western"><surname>Casorrán-Amilburu</surname><given-names>C</given-names></name>
+<name name-style="western"><surname>Dekkers</surname><given-names>M</given-names></name>
+<name name-style="western"><surname>Herczog</surname><given-names>E</given-names></name>
+<name name-style="western"><surname>Loozen</surname><given-names>N</given-names></name>
+<name name-style="western"><surname>Repanas</surname><given-names>K</given-names></name>
+<name name-style="western"><surname>Russell</surname><given-names>K</given-names></name>
+<name name-style="western"><surname>Stall</surname><given-names>S</given-names></name>
+</person-group>. <year>2020</year>. <article-title>The FAIR data maturity model:
+an approach to harmonise FAIR assessments</article-title>. <source>Data Sci
+J</source>.
+<volume>19</volume>(<issue>1</issue>):<fpage>41</fpage>.</mixed-citation></ref><ref id="bibr3-00220345221101321"><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<name name-style="western"><surname>Baker</surname><given-names>M</given-names></name>
+</person-group>. <year>2016</year>. <article-title>1,500 scientists lift the lid
+on reproducibility</article-title>. <source>Nature</source>.
+<volume>533</volume>(<issue>7604</issue>):<fpage>452</fpage>–<lpage>454</lpage>.<pub-id pub-id-type="pmid">27225100</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1038/533452a</pub-id></mixed-citation></ref><ref id="bibr4-00220345221101321"><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<name name-style="western"><surname>Choi</surname><given-names>Y-L</given-names></name>
+<name name-style="western"><surname>Jang</surname><given-names>Y-E</given-names></name>
+<name name-style="western"><surname>Kim</surname><given-names>BS</given-names></name>
+<name name-style="western"><surname>Kim</surname><given-names>J-W</given-names></name>
+<name name-style="western"><surname>Kim</surname><given-names>Y</given-names></name>
+</person-group>. <year>2020</year>. <article-title>Pre-application of dentin
+bonding agent prevents discoloration caused by mineral trioxide
+aggregate</article-title>. <source>BMC Oral Health</source>.
+<volume>20</volume>(<issue>1</issue>):<fpage>163</fpage>.<pub-id pub-id-type="pmid">32493290</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1186/s12903-020-01151-1</pub-id><pub-id pub-id-type="pmcid">PMC7268677</pub-id></mixed-citation></ref><ref id="bibr5-00220345221101321"><mixed-citation publication-type="webpage">
+<collab>Europe PubMed Central</collab>. <year>2021</year>. <article-title>About
+Europe PMC</article-title> [<comment>accessed 2022 Jan 27</comment>].
+<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://europepmc.org/About" ext-link-type="uri">https://europepmc.org/About</ext-link></mixed-citation></ref><ref id="bibr6-00220345221101321"><mixed-citation publication-type="webpage">
+<collab>European Research Council</collab>. <year>2021</year>.
+<article-title>Open research data and data management plans</article-title>.
+<source>ERC Scientific Council</source>, <month>August</month>
+<day>11</day> [<comment>accessed 2022 May 2</comment>]. <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://erc.europa.eu/content/open-research-data-and-data-management-plans-information-erc-grantees" ext-link-type="uri">https://erc.europa.eu/content/open-research-data-and-data-management-plans-information-erc-grantees</ext-link></mixed-citation></ref><ref id="bibr7-00220345221101321"><mixed-citation publication-type="webpage">
+<person-group person-group-type="author">
+<name name-style="western"><surname>Grinspan</surname><given-names>D</given-names></name>
+<name name-style="western"><surname>Worker</surname><given-names>J</given-names></name>
+</person-group>. <year>2021</year>. <article-title>The payoffs of open climate
+data</article-title>. <source>World Resources Institute</source>,
+<month>March</month>
+<day>9</day> [<comment>accessed 2022 Apr 7</comment>]. <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://www.wri.org/insights/payoffs-open-climate-data" ext-link-type="uri">https://www.wri.org/insights/payoffs-open-climate-data</ext-link></mixed-citation></ref><ref id="bibr8-00220345221101321"><mixed-citation publication-type="webpage">
+<person-group person-group-type="author">
+<name name-style="western"><surname>Hendricks</surname><given-names>P</given-names></name>
+</person-group>. <year>2015</year>. <article-title>anonymizer: anonymize data
+containing personally identifiable information</article-title> [accessed
+2021 Dec 20]. <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://github.com/paulhendricks/anonymizer" ext-link-type="uri">https://github.com/paulhendricks/anonymizer</ext-link></mixed-citation></ref><ref id="bibr9-00220345221101321"><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<name name-style="western"><surname>Hood</surname><given-names>L</given-names></name>
+<name name-style="western"><surname>Flores</surname><given-names>M</given-names></name>
+</person-group>. <year>2012</year>. <article-title>A personal view on systems
+medicine and the emergence of proactive P4 medicine: predictive, preventive,
+personalized and participatory</article-title>. <source>N
+Biotechnol</source>.
+<volume>29</volume>(<issue>6</issue>):<fpage>613</fpage>–<lpage>624</lpage>.<pub-id pub-id-type="pmid">22450380</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.nbt.2012.03.004</pub-id></mixed-citation></ref><ref id="bibr10-00220345221101321"><mixed-citation publication-type="webpage">
+<person-group person-group-type="author">
+<name name-style="western"><surname>Kim</surname><given-names>YM</given-names></name>
+<name name-style="western"><surname>Choi</surname><given-names>YL</given-names></name>
+<name name-style="western"><surname>Jang</surname><given-names>YE</given-names></name>
+<name name-style="western"><surname>Kim</surname><given-names>BS</given-names></name>
+<name name-style="western"><surname>Kim</surname><given-names>JW</given-names></name>
+</person-group>. <year>2020</year>. <article-title>Pre - application of dentin
+bonding agent prevents discoloration caused by mineral trioxide
+aggregate</article-title> [<comment>accessed 2022 Jan 27</comment>].
+<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://zenodo.org/record/3842663" ext-link-type="uri">https://zenodo.org/record/3842663</ext-link><pub-id pub-id-type="doi" assigning-authority="pmc">10.1186/s12903-020-01151-1</pub-id><pub-id pub-id-type="pmcid">PMC7268677</pub-id><pub-id pub-id-type="pmid">32493290</pub-id></mixed-citation></ref><ref id="bibr11-00220345221101321"><mixed-citation publication-type="webpage">
+<person-group person-group-type="author">
+<name name-style="western"><surname>Koers</surname><given-names>H</given-names></name>
+<name name-style="western"><surname>Gruenpeter</surname><given-names>M</given-names></name>
+<name name-style="western"><surname>Herterich</surname><given-names>P</given-names></name>
+<name name-style="western"><surname>Hooft</surname><given-names>R</given-names></name>
+<name name-style="western"><surname>Jones</surname><given-names>S</given-names></name>
+<name name-style="western"><surname>Parland-von Essen</surname><given-names>J</given-names></name>
+<name name-style="western"><surname>Staiger</surname><given-names>C</given-names></name>
+</person-group>. <year>2020</year>. <article-title>Assessment report on
+“FAIRness of services.” FAIRsFAIR</article-title> [<comment>accessed 2021
+Dec 20</comment>]. <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://zenodo.org/record/3688762" ext-link-type="uri">https://zenodo.org/record/3688762</ext-link></mixed-citation></ref><ref id="bibr12-00220345221101321"><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<name name-style="western"><surname>Landi</surname><given-names>A</given-names></name>
+<name name-style="western"><surname>Thompson</surname><given-names>M</given-names></name>
+<name name-style="western"><surname>Giannuzzi</surname><given-names>V</given-names></name>
+<name name-style="western"><surname>Bonifazi</surname><given-names>F</given-names></name>
+<name name-style="western"><surname>Labastida</surname><given-names>I</given-names></name>
+<name name-style="western"><surname>da Silva Santos</surname><given-names>LOB</given-names></name>
+<name name-style="western"><surname>Roos</surname><given-names>M</given-names></name>
+</person-group>. <year>2020</year>. <article-title>The “A” of FAIR—as open as
+possible, as closed as necessary</article-title>. <source>Data
+Intell</source>.
+<volume>2</volume>(<issue>1–2</issue>):<fpage>47</fpage>–<lpage>55</lpage>.</mixed-citation></ref><ref id="bibr13-00220345221101321"><mixed-citation publication-type="book">
+<person-group person-group-type="editor">
+<name name-style="western"><surname>Lavrakas</surname><given-names>PJ</given-names></name>
+</person-group> editor. <year>2008</year>. <source>Encyclopedia of survey
+research methods</source>. <publisher-loc>Thousand Oaks
+(CA)</publisher-loc>: <publisher-name>SAGE</publisher-name>.</mixed-citation></ref><ref id="bibr14-00220345221101321"><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<name name-style="western"><surname>Levchenko</surname><given-names>M</given-names></name>
+<name name-style="western"><surname>Gou</surname><given-names>Y</given-names></name>
+<name name-style="western"><surname>Graef</surname><given-names>F</given-names></name>
+<name name-style="western"><surname>Hamelers</surname><given-names>A</given-names></name>
+<name name-style="western"><surname>Huang</surname><given-names>Z</given-names></name>
+<name name-style="western"><surname>Ide-Smith</surname><given-names>M</given-names></name>
+<name name-style="western"><surname>Iyer</surname><given-names>A</given-names></name>
+<name name-style="western"><surname>Kilian</surname><given-names>O</given-names></name>
+<name name-style="western"><surname>Katuri</surname><given-names>J</given-names></name>
+<name name-style="western"><surname>Kim</surname><given-names>J-H</given-names></name>
+</person-group>, <etal>et al</etal>. <year>2018</year>. <article-title>Europe
+PMC</article-title>. <source>Nucleic Acids Res</source>.
+<volume>46</volume>(<issue>D1</issue>):<fpage>D1254</fpage>–<lpage>D1260</lpage>.<pub-id pub-id-type="pmid">29161421</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1093/nar/gkx1005</pub-id><pub-id pub-id-type="pmcid">PMC5753258</pub-id></mixed-citation></ref><ref id="bibr15-00220345221101321"><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<name name-style="western"><surname>Liu</surname><given-names>K</given-names></name>
+<name name-style="western"><surname>Acharya</surname><given-names>A</given-names></name>
+<name name-style="western"><surname>Alai</surname><given-names>S</given-names></name>
+<name name-style="western"><surname>Schleyer</surname><given-names>TK</given-names></name>
+</person-group>. <year>2013</year>. <article-title>Using electronic dental
+record data for research: a data-mapping study</article-title>. <source>J
+Dent Res</source>.
+<volume>92</volume>(<issue>7</issue>):<fpage>90S</fpage>–<lpage>96S</lpage>.<pub-id pub-id-type="pmid">23690362</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1177/0022034513487560</pub-id><pub-id pub-id-type="pmcid">PMC3706179</pub-id></mixed-citation></ref><ref id="bibr16-00220345221101321"><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<name name-style="western"><surname>Lucena</surname><given-names>C</given-names></name>
+<name name-style="western"><surname>López</surname><given-names>JM</given-names></name>
+<name name-style="western"><surname>Abalos</surname><given-names>C</given-names></name>
+<name name-style="western"><surname>Robles</surname><given-names>V</given-names></name>
+<name name-style="western"><surname>Pulgar</surname><given-names>R</given-names></name>
+</person-group>. <year>2011</year>. <article-title>Statistical errors in
+microleakage studies in operative dentistry: a survey of the literature
+2001–2009</article-title>. <source>Eur J Oral Sci</source>.
+<volume>119</volume>(<issue>6</issue>):<fpage>504</fpage>–<lpage>510</lpage>.<pub-id pub-id-type="pmid">22112038</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/j.1600-0722.2011.00892.x</pub-id></mixed-citation></ref><ref id="bibr17-00220345221101321"><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<name name-style="western"><surname>Mello</surname><given-names>MM</given-names></name>
+<name name-style="western"><surname>Francer</surname><given-names>JK</given-names></name>
+<name name-style="western"><surname>Wilenzick</surname><given-names>M</given-names></name>
+<name name-style="western"><surname>Teden</surname><given-names>P</given-names></name>
+<name name-style="western"><surname>Bierer</surname><given-names>BE</given-names></name>
+<name name-style="western"><surname>Barnes</surname><given-names>M</given-names></name>
+</person-group>. <year>2013</year>. <article-title>Preparing for responsible
+sharing of clinical trial data</article-title>. <source>N Engl J
+Med</source>.
+<volume>369</volume>(<issue>17</issue>):<fpage>1651</fpage>–<lpage>1658</lpage>.<pub-id pub-id-type="pmid">24144394</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1056/NEJMhle1309073</pub-id></mixed-citation></ref><ref id="bibr18-00220345221101321"><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<name name-style="western"><surname>Miyakawa</surname><given-names>T</given-names></name>
+</person-group>. <year>2020</year>. <article-title>No raw data, no science:
+another possible source of the reproducibility crisis</article-title>.
+<source>Mol Brain</source>.
+<volume>13</volume>(<issue>1</issue>):<fpage>24</fpage>.<pub-id pub-id-type="pmid">32079532</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1186/s13041-020-0552-2</pub-id><pub-id pub-id-type="pmcid">PMC7033918</pub-id></mixed-citation></ref><ref id="bibr19-00220345221101321"><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<name name-style="western"><surname>Morris</surname><given-names>A</given-names></name>
+</person-group>. <year>2019</year>. <article-title>Health data research UK (HDR
+UK): options and opportunities for health data science</article-title>.
+<source>Clin Chim Acta</source>.
+<volume>493</volume>:<fpage>S761</fpage>.</mixed-citation></ref><ref id="bibr20-00220345221101321"><mixed-citation publication-type="book">
+<collab>National Academies of Sciences, Engineering, and Medicine</collab>.
+<year>2019</year>. <part-title>Confidence in science. In: Reproducibility
+and replicability in science</part-title>. <publisher-loc>Washington
+(DC)</publisher-loc>: <publisher-name>National Academies
+Press</publisher-name>. p. <fpage>143</fpage>–<lpage>162</lpage>.
+doi:<pub-id pub-id-type="doi">10.17226/25303</pub-id></mixed-citation></ref><ref id="bibr21-00220345221101321"><mixed-citation publication-type="gov">
+<collab>National Institute of Dental and Craniofacial Research</collab>.
+<year>2022</year>. <article-title>NIDCR congressional justification FY
+2021</article-title> [<comment>accessed 2022 Apr 4</comment>]. <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://www.nidcr.nih.gov/sites/default/files/2021-05/nidcr-congressional-justification-2022.pdf" ext-link-type="uri">https://www.nidcr.nih.gov/sites/default/files/2021-05/nidcr-congressional-justification-2022.pdf</ext-link></mixed-citation></ref><ref id="bibr22-00220345221101321"><mixed-citation publication-type="gov">
+<collab>National Institutes of Health</collab>. <year>2022</year>.
+<article-title>Data management and sharing policy overview</article-title>
+[<comment>accessed 2022 Apr 6</comment>]. <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://sharing.nih.gov/data-management-and-sharing-policy/about-data-management-sharing-policy/data-management-and-sharing-policy-overview" ext-link-type="uri">https://sharing.nih.gov/data-management-and-sharing-policy/about-data-management-sharing-policy/data-management-and-sharing-policy-overview</ext-link></mixed-citation></ref><ref id="bibr23-00220345221101321"><mixed-citation publication-type="gov">
+<collab>National Library of Medicine</collab>. <year>2021</year>.
+<article-title>MEDLINE/PubMed dental journal search
+strategy</article-title>. <source>PubMed Special Queries</source>,
+<month>October</month>
+<day>18</day> [<comment>accessed 2022 Apr 6</comment>]. <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://www.nlm.nih.gov/services/queries/dental_strategy.html" ext-link-type="uri">https://www.nlm.nih.gov/services/queries/dental_strategy.html</ext-link></mixed-citation></ref><ref id="bibr24-00220345221101321"><mixed-citation publication-type="webpage">
+<collab>OECD</collab>. <year>2018</year>. <article-title>Open
+Science—OECD</article-title> [<comment>accessed 2022 Apr 7</comment>].
+<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://www.oecd.org/sti/inno/open-science.htm" ext-link-type="uri">https://www.oecd.org/sti/inno/open-science.htm</ext-link></mixed-citation></ref><ref id="bibr25-00220345221101321"><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<name name-style="western"><surname>Page</surname><given-names>MJ</given-names></name>
+<name name-style="western"><surname>Nguyen</surname><given-names>P-Y</given-names></name>
+<name name-style="western"><surname>Hamilton</surname><given-names>DG</given-names></name>
+<name name-style="western"><surname>Haddaway</surname><given-names>NR</given-names></name>
+<name name-style="western"><surname>Kanukula</surname><given-names>R</given-names></name>
+<name name-style="western"><surname>Moher</surname><given-names>D</given-names></name>
+<name name-style="western"><surname>McKenzie</surname><given-names>JE</given-names></name>
+</person-group>. <year>2022</year>. <article-title>Data and code availability
+statements in systematic reviews of interventions are often missing or
+inaccurate: a content analysis</article-title>. <source>J Clin
+Epidemiol</source>.
+<volume>47</volume>:<fpage>1</fpage>–<lpage>10</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.jclinepi.2022.03.003</pub-id><pub-id pub-id-type="pmid">35278609</pub-id></mixed-citation></ref><ref id="bibr26-00220345221101321"><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<name name-style="western"><surname>Riedel</surname><given-names>N</given-names></name>
+<name name-style="western"><surname>Kip</surname><given-names>M</given-names></name>
+<name name-style="western"><surname>Bobrov</surname><given-names>E</given-names></name>
+</person-group>. <year>2020</year>. <article-title>ODDPub—a text-mining
+algorithm to detect data sharing in biomedical publications</article-title>.
+<source>Data Sci J</source>.
+<volume>19</volume>(<issue>1</issue>):<fpage>42</fpage>.</mixed-citation></ref><ref id="bibr27-00220345221101321"><mixed-citation publication-type="webpage">
+<collab>Royal Society</collab>. <year>2012</year>. <article-title>Science as an
+open enterprise</article-title>. Royal Society Report No. DES2482
+[<comment>accessed 2022 Jan 28</comment>]. <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://royalsociety.org/topics-policy/projects/science-public-enterprise/report/" ext-link-type="uri">https://royalsociety.org/topics-policy/projects/science-public-enterprise/report/</ext-link></mixed-citation></ref><ref id="bibr28-00220345221101321"><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<name name-style="western"><surname>Schwendicke</surname><given-names>F</given-names></name>
+<name name-style="western"><surname>Krois</surname><given-names>J</given-names></name>
+</person-group>. <year>2022</year>. <article-title>Data dentistry: how data are
+changing clinical care and research</article-title>. <source>J Dent
+Res</source>.
+<volume>101</volume>(<issue>1</issue>):<fpage>21</fpage>–<lpage>29</lpage>.<pub-id pub-id-type="pmid">34238040</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1177/00220345211020265</pub-id><pub-id pub-id-type="pmcid">PMC8721539</pub-id></mixed-citation></ref><ref id="bibr29-00220345221101321"><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<name name-style="western"><surname>Schwendicke</surname><given-names>F</given-names></name>
+<name name-style="western"><surname>Marazita</surname><given-names>ML</given-names></name>
+<name name-style="western"><surname>Jakubovics</surname><given-names>NS</given-names></name>
+<name name-style="western"><surname>Krois</surname><given-names>J.</given-names></name>
+</person-group>
+<year>2022</year>. <article-title>Big data and complex data analytics: breaking
+peer review?</article-title>
+<source>J Dent Res</source>.
+<volume>101</volume>(<issue>4</issue>):<fpage>369</fpage>–<lpage>370</lpage>.<pub-id pub-id-type="pmid">35048725</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1177/00220345211070983</pub-id><pub-id pub-id-type="pmcid">PMC8935526</pub-id></mixed-citation></ref><ref id="bibr30-00220345221101321"><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<name name-style="western"><surname>Serghiou</surname><given-names>S</given-names></name>
+<name name-style="western"><surname>Contopoulos-Ioannidis</surname><given-names>DG</given-names></name>
+<name name-style="western"><surname>Boyack</surname><given-names>KW</given-names></name>
+<name name-style="western"><surname>Riedel</surname><given-names>N</given-names></name>
+<name name-style="western"><surname>Wallach</surname><given-names>JD</given-names></name>
+<name name-style="western"><surname>Ioannidis</surname><given-names>JPA</given-names></name>
+</person-group>. <year>2021</year>. <article-title>Assessment of transparency
+indicators across the biomedical literature: how open is
+open?</article-title>
+<source>PLoS Biol</source>.
+<volume>19</volume>(<issue>3</issue>):<fpage>e3001107</fpage>.<pub-id pub-id-type="pmid">33647013</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1371/journal.pbio.3001107</pub-id><pub-id pub-id-type="pmcid">PMC7951980</pub-id></mixed-citation></ref><ref id="bibr31-00220345221101321"><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<name name-style="western"><surname>Spallek</surname><given-names>H</given-names></name>
+<name name-style="western"><surname>Weinberg</surname><given-names>SM</given-names></name>
+<name name-style="western"><surname>Manz</surname><given-names>M</given-names></name>
+<name name-style="western"><surname>Nanayakkara</surname><given-names>S</given-names></name>
+<name name-style="western"><surname>Zhou</surname><given-names>X</given-names></name>
+<name name-style="western"><surname>Johnson</surname><given-names>L</given-names></name>
+</person-group>. <year>2019</year>. <article-title>Perceptions and attitudes
+toward data sharing among dental researchers</article-title>. <source>JDR
+Clin Trans Res</source>.
+<volume>4</volume>(<issue>1</issue>):<fpage>68</fpage>–<lpage>75</lpage>.<pub-id pub-id-type="pmid">30931763</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1177/2380084418790451</pub-id></mixed-citation></ref><ref id="bibr32-00220345221101321"><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<name name-style="western"><surname>Tachalov</surname><given-names>VV</given-names></name>
+<name name-style="western"><surname>Orekhova</surname><given-names>LY</given-names></name>
+<name name-style="western"><surname>Kudryavtseva</surname><given-names>TV</given-names></name>
+<name name-style="western"><surname>Loboda</surname><given-names>ES</given-names></name>
+<name name-style="western"><surname>Pachkoriia</surname><given-names>MG</given-names></name>
+<name name-style="western"><surname>Berezkina</surname><given-names>IV</given-names></name>
+<name name-style="western"><surname>Golubnitschaja</surname><given-names>O</given-names></name>
+</person-group>. <year>2021</year>. <article-title>Making a complex dental care
+tailored to the person: population health in focus of predictive, preventive
+and personalised (3P) medical approach</article-title>. <source>EPMA
+J</source>.
+<volume>12</volume>(<issue>2</issue>):<fpage>129</fpage>–<lpage>140</lpage>.<pub-id pub-id-type="pmid">33897916</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1007/s13167-021-00240-7</pub-id><pub-id pub-id-type="pmcid">PMC8053896</pub-id></mixed-citation></ref><ref id="bibr33-00220345221101321"><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<name name-style="western"><surname>Truong</surname><given-names>N</given-names></name>
+<name name-style="western"><surname>Sun</surname><given-names>K</given-names></name>
+<name name-style="western"><surname>Wang</surname><given-names>S</given-names></name>
+<name name-style="western"><surname>Guitton</surname><given-names>F</given-names></name>
+<name name-style="western"><surname>Guo</surname><given-names>Y</given-names></name>
+</person-group>. <year>2021</year>. <article-title>Privacy preservation in
+federated learning: an insightful survey from the GDPR
+perspective</article-title>. <source>Comput Secur</source>.
+<volume>110</volume>:<fpage>102402</fpage>.</mixed-citation></ref><ref id="bibr34-00220345221101321"><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<name name-style="western"><surname>Uddin</surname><given-names>M</given-names></name>
+<name name-style="western"><surname>Wang</surname><given-names>Y</given-names></name>
+<name name-style="western"><surname>Woodbury-Smith</surname><given-names>M</given-names></name>
+</person-group>. <year>2019</year>. <article-title>Artificial intelligence for
+precision medicine in neurodevelopmental disorders</article-title>.
+<source>NPJ Digit Med</source>.
+<volume>2</volume>:<fpage>112</fpage>.<pub-id pub-id-type="pmid">31799421</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1038/s41746-019-0191-0</pub-id><pub-id pub-id-type="pmcid">PMC6872596</pub-id></mixed-citation></ref><ref id="bibr35-00220345221101321"><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<name name-style="western"><surname>Vazquez</surname><given-names>E</given-names></name>
+<name name-style="western"><surname>Gouraud</surname><given-names>H</given-names></name>
+<name name-style="western"><surname>Naudet</surname><given-names>F</given-names></name>
+<name name-style="western"><surname>Gross</surname><given-names>CP</given-names></name>
+<name name-style="western"><surname>Krumholz</surname><given-names>HM</given-names></name>
+<name name-style="western"><surname>Ross</surname><given-names>JS</given-names></name>
+<name name-style="western"><surname>Wallach</surname><given-names>JD</given-names></name>
+</person-group>. <year>2021</year>. <article-title>Characteristics of available
+studies and dissemination of research using major clinical data sharing
+platforms</article-title>. <source>Clin Trials</source>.
+<volume>18</volume>(<issue>6</issue>):<fpage>657</fpage>–<lpage>666</lpage>.<pub-id pub-id-type="pmid">34407656</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1177/17407745211038524</pub-id><pub-id pub-id-type="pmcid">PMC8595516</pub-id></mixed-citation></ref><ref id="bibr36-00220345221101321"><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<name name-style="western"><surname>von Elm</surname><given-names>E</given-names></name>
+<name name-style="western"><surname>Altman</surname><given-names>DG</given-names></name>
+<name name-style="western"><surname>Egger</surname><given-names>M</given-names></name>
+<name name-style="western"><surname>Pocock</surname><given-names>SJ</given-names></name>
+<name name-style="western"><surname>Gøtzsche</surname><given-names>PC</given-names></name>
+<name name-style="western"><surname>Vandenbroucke</surname><given-names>JP;</given-names></name>
+<name name-style="western"><surname>STROBE</surname><given-names>Initiative</given-names></name>
+</person-group>. <year>2007</year>. <article-title>The Strengthening the
+Reporting of Observational Studies in Epidemiology (STROBE) statement:
+guidelines for reporting observational studies</article-title>. <source>Ann
+Intern Med</source>.
+<volume>147</volume>(<issue>8</issue>):<fpage>573</fpage>–<lpage>577</lpage>.<pub-id pub-id-type="pmid">17938396</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.7326/0003-4819-147-8-200710160-00010</pub-id></mixed-citation></ref><ref id="bibr37-00220345221101321"><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<name name-style="western"><surname>Walji</surname><given-names>MF</given-names></name>
+<name name-style="western"><surname>Spallek</surname><given-names>H</given-names></name>
+<name name-style="western"><surname>Kookal</surname><given-names>KK</given-names></name>
+<name name-style="western"><surname>Barrow</surname><given-names>J</given-names></name>
+<name name-style="western"><surname>Magnuson</surname><given-names>B</given-names></name>
+<name name-style="western"><surname>Tiwari</surname><given-names>T</given-names></name>
+<name name-style="western"><surname>Oyoyo</surname><given-names>U</given-names></name>
+<name name-style="western"><surname>Brandt</surname><given-names>M</given-names></name>
+<name name-style="western"><surname>Howe</surname><given-names>BJ</given-names></name>
+<name name-style="western"><surname>Anderson</surname><given-names>GC</given-names></name>
+</person-group>, <etal>et al</etal>. <year>2022</year>. <article-title>BigMouth:
+development and maintenance of a successful dental data
+repository</article-title>. <source>J Am Med Inform Assoc</source>.
+<volume>29</volume>(<issue>4</issue>):<fpage>701</fpage>–<lpage>706</lpage>.<pub-id pub-id-type="pmid">35066586</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1093/jamia/ocac001</pub-id><pub-id pub-id-type="pmcid">PMC8922177</pub-id></mixed-citation></ref><ref id="bibr38-00220345221101321"><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<name name-style="western"><surname>Wallach</surname><given-names>JD</given-names></name>
+<name name-style="western"><surname>Boyack</surname><given-names>KW</given-names></name>
+<name name-style="western"><surname>Ioannidis</surname><given-names>JPA</given-names></name>
+</person-group>. <year>2018</year>. <article-title>Reproducible research
+practices, transparency, and open access data in the biomedical literature,
+2015–2017</article-title>. <source>PLoS Biol</source>.
+<volume>16</volume>(<issue>11</issue>):<fpage>e2006930</fpage>.<pub-id pub-id-type="pmid">30457984</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1371/journal.pbio.2006930</pub-id><pub-id pub-id-type="pmcid">PMC6245499</pub-id></mixed-citation></ref><ref id="bibr39-00220345221101321"><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<name name-style="western"><surname>Wilkinson</surname><given-names>MD</given-names></name>
+<name name-style="western"><surname>Dumontier</surname><given-names>M</given-names></name>
+<name name-style="western"><surname>Aalbersberg</surname><given-names>IJJ</given-names></name>
+<name name-style="western"><surname>Appleton</surname><given-names>G</given-names></name>
+<name name-style="western"><surname>Axton</surname><given-names>M</given-names></name>
+<name name-style="western"><surname>Baak</surname><given-names>A</given-names></name>
+<name name-style="western"><surname>Blomberg</surname><given-names>N</given-names></name>
+<name name-style="western"><surname>Boiten</surname><given-names>J-W</given-names></name>
+<name name-style="western"><surname>da Silva Santos</surname><given-names>LB</given-names></name>
+<name name-style="western"><surname>Bourne</surname><given-names>PE</given-names></name>
+</person-group>, <etal>et al</etal>. <year>2016</year>. <article-title>The FAIR
+guiding principles for scientific data management and
+stewardship</article-title>. <source>Sci Data</source>.
+<volume>3</volume>:<fpage>160018</fpage>.<pub-id pub-id-type="pmid">26978244</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1038/sdata.2016.18</pub-id><pub-id pub-id-type="pmcid">PMC4792175</pub-id></mixed-citation></ref><ref id="bibr40-00220345221101321"><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<name name-style="western"><surname>Wilkinson</surname><given-names>MD</given-names></name>
+<name name-style="western"><surname>Dumontier</surname><given-names>M</given-names></name>
+<name name-style="western"><surname>Sansone</surname><given-names>S-A</given-names></name>
+<name name-style="western"><surname>Bonino da Silva Santos</surname><given-names>LO</given-names></name>
+<name name-style="western"><surname>Prieto</surname><given-names>M</given-names></name>
+<name name-style="western"><surname>Batista</surname><given-names>D</given-names></name>
+<name name-style="western"><surname>McQuilton</surname><given-names>P</given-names></name>
+<name name-style="western"><surname>Kuhn</surname><given-names>T</given-names></name>
+<name name-style="western"><surname>Rocca-Serra</surname><given-names>P</given-names></name>
+<name name-style="western"><surname>Crosas</surname><given-names>M</given-names></name>
+</person-group>, <etal>et al</etal>. <year>2019</year>.
+<article-title>Evaluating FAIR maturity through a scalable, automated,
+community-governed framework</article-title>. <source>Sci Data</source>.
+<volume>6</volume>(<issue>1</issue>):<fpage>174</fpage>.<pub-id pub-id-type="pmid">31541130</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1038/s41597-019-0184-5</pub-id><pub-id pub-id-type="pmcid">PMC6754447</pub-id></mixed-citation></ref></ref-list></back></article>

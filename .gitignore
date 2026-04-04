@@ -1,0 +1,6 @@
+.DS_Store
+docs/
+data/raw/xml/
+data/processed/*.rds
+data/processed/url_checks_checkpoint.rds
+data/raw/search/*.rds
